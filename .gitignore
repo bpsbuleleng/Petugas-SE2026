@@ -1,0 +1,9 @@
+# Skrip generator QR — JANGAN di-push (hasilnya saja yang di-push: folder qr/)
+generate_qr.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
